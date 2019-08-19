@@ -12,6 +12,8 @@
 
 The 7i93 ships default with an IP address of `192.168.1.121`.  As long as we don't want to put this machine on the Internet (we generally don't), then we can just keep the single-cable connection between the on-board ethernet and the 7i93, with the PC configured with a static IP address of `192.168.1.120`.  If this is working properly you should be able to ping the 7i93 and run `mesaflash`.
 
+The boards are powered by an external 5V supply.  As the 7i93 cannot be configured to disable power on pins 49 and 50 the two 7i40 cards are powered via the 50-pin cable.  The 7i37TA has the jumper set to power from `p1` and is independently powered.  The jumpers on the 7i40's are set to differential encoders, with one card set to motors 0,1 and one set to 2,3.
+
 ## 7i93 firmware
 In retrospect the firmware the 7i93 shipped with was probably fine for our configuration (shown in the `sed` script below).
 By default firmware files are found in `/usr/share/doc/hostmot2-firmware-<board>/`.  We downloaded the latest firmware files and referenced them from the linuxcnc user's home directory.
