@@ -1,6 +1,7 @@
 This page contains todo items for the project:
 
 - [x] Test the Y axis homing Hall effect switch integration with LinuxCNC
+Jim and Scott got this working 8/18/2019 using the simple circuit Chris worked out with a pull-up resistor to 5V.  It is currently just bread-boarded. 
 - [ ] Continue to work on wiring for the encoders, homing, motors, and other I/O.
 - [ ] Do we have a contactor for the vacuum pump?
 - [ ] Implement an estop 
