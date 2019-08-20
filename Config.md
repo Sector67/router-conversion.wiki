@@ -1,5 +1,5 @@
 # Sector67 router configuration notes
-## Hardware
+## Control system hardware
 
 1x Mesa 7i93 Ethernet Anything I/O
 [manual](http://www.mesanet.com/pdf/parallel/7i93man.pdf)
