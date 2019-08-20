@@ -4,5 +4,7 @@
 
 ## Encoders and axis movement
 
-||Axis || Encoder Counts || Motor Pulley || Pinion pulley || Pinion Teeth || Rack TPI
-| X | 512 | | | | 
+|Axis | Encoder Counts per rev | Motor Pulley teeth | Pinion pulley teeth | Pinion teeth | Rack TPI | Encoder counts per inch |
+|-----|------------------------|--------------------|---------------------|--------------|----------|-----------------------------|
+| X   | 512                    |                    |                     |              |          |                     
+                |
