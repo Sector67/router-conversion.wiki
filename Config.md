@@ -54,7 +54,18 @@ sudo dmesg -c
 <start LinuxCNC>
 dmesg > hm2.txt
 ```
+You can also try this:
 
+Power up the system but do not start LinuxCNC.
+Open a terminal:
+```
+halrun
+loadrt hostmot2
+loadrt hm2_pci
+show pin
+show param
+exit
+```
 To see the pinout when running LinuxCNC with uspace, start linuxcnc via command line (see the command line in the desktop shortcut).  Output should look like this, with the appropriate number of pwms and encoders as well as GPIO:
 
 ```
