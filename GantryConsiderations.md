@@ -12,6 +12,10 @@ There is a lot of good information here:
 
 https://forum.linuxcnc.org/pathpilot/34359-pathpilot-2-0-2-adding-rtlib-s
 
+and here:
+
+https://forum.linuxcnc.org/16-stepconf-wizard/34071-setting-up-a-gantry-with-4-joints-and-3-axes
+
 about compiling additional components.
 
 Next steps:
