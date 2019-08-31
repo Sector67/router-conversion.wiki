@@ -1,0 +1,32 @@
+# This document describes the installation procedure for the gantry router at Sector67.
+
+## Special considerations ad decisions for this project
+Some considerations when building this machine:
+
+* We are using Mesa hardware (7i93) that requires the hm2_eth driver, which only works in uspace.  This means the stock RTAI kernel supplied with the current live CD will not work without modification.  As a result, it makes sense to make use of a newer image.  Images are available at (http://www.linuxcnc.org/testing-stretch-rtpreempt/
+).  These will eventually get officially released, but are usable for now.  We are using the latest `linuxcnc-stretch-uspace-amd64.iso`, currently `-r13`.  Starting from the RTPreempt kernel simplifies the install significantly.  An additional benefit of this approach is that instead of the ancient `wheezy` distribution we move forward to the newer debian `stretch` distribution.
+
+* Configuring the `XXYZ` servo gantry configuration (tandem X motors) is much simpler in LinuxCNC 2.8.x.  As a result we will be using 2.8.x to get the machine working.  2.8.x is not officially released yet either, but will be hopefully soon.  PathPilot is also not yet based on 2.8.x, so we will not be able to move the configuration over to PathPilot for a while.
+
+* The pncconf wizard in LinuxCNC 2.8.x does not yet support the 7i93 Mesa card nor servo-based tandem axes.  So we will need to make manual modifications to the pncconf-generated files to get a working configuration. 
+
+# Installing 
+## Basic LinuxCNC install
+To get started we need to build an install USB stick from the .iso file and work through the installation process.  That process is documented elsewhere and depends on what OS you are using to generate the install, so I am not documenting that here.  During installation it is helpful to be connected to the Internet, although eventually we may have this machine isolated.
+
+## Upgrade to 2.8.x
+After installation, you will have LinuxCNC 2.7.x installed.  To upgrade, you can add the following lines to your `
+/etc/apt/sources.list.d/linuxcnc.list` file:
+
+```
+deb buildbot.linuxcnc.org/ stretch 2.8-rtpreempt
+deb-src buildbot.linuxcnc.org/ stretch 2.8-rtpreempt
+```
+
+and then run the following to upgrade:
+
+```
+sudo apt-get update
+sudo apt-get install linuxcnc-uspace
+```
+
