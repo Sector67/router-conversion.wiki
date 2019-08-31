@@ -1,7 +1,7 @@
 # This document describes the installation procedure for the gantry router at Sector67.
 
 ## Special considerations adn decisions for this project
-Some considerations when building this machine:
+Some considerations when building this machine as of 8/31/2019:
 
 * We are using Mesa hardware (7i93) that requires the hm2_eth driver, which only works in uspace.  This means the stock RTAI kernel supplied with the current live CD will not work without modification.  As a result, it makes sense to make use of a newer image.  Images are available at (http://www.linuxcnc.org/testing-stretch-rtpreempt/
 ).  These will eventually get officially released, but are usable for now.  We are using the latest `linuxcnc-stretch-uspace-amd64.iso`, currently `-r13`.  Starting from the RTPreempt kernel simplifies the install significantly.  An additional benefit of this approach is that instead of the ancient `wheezy` distribution we move forward to the newer debian `stretch` distribution.
