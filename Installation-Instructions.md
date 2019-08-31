@@ -30,3 +30,10 @@ sudo apt-get update
 sudo apt-get install linuxcnc-uspace
 ```
 
+## Generating a config via pncconf
+
+## Fixing the generated pncconf
+
+## Tuning the servo motors
+
+
