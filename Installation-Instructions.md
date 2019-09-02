@@ -22,8 +22,7 @@ After installation, you will have LinuxCNC 2.7.x installed.  To upgrade, you can
 deb buildbot.linuxcnc.org/ stretch 2.8-rtpreempt
 deb-src buildbot.linuxcnc.org/ stretch 2.8-rtpreempt
 ```
-
-and then run the following to upgrade:
+You should also comment out the existing 2.7 entries in that file.  Then run the following to upgrade:
 
 ```
 sudo apt-get update
