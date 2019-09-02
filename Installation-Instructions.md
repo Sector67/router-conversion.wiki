@@ -14,6 +14,15 @@ Some considerations when building this machine as of 8/31/2019:
 ## Basic LinuxCNC install
 To get started we need to build an install USB stick from the .iso file and work through the installation process.  That process is documented elsewhere and depends on what OS you are using to generate the install, so I am not documenting that here.  During installation it is helpful to be connected to the Internet, although eventually we may have this machine isolated.
 
+## Auto login
+To have the machine auto-login, edit the `/etc/lightdm/lightdm.conf` file and configure the following:
+
+```
+autologin-user=linuxcnc
+autologin-user-timeout=0
+```
+in the `[Seat:*]` section of the configuration.  Take extra care that you are not editing a comment section, as those same settings show up there as well.
+
 ## Upgrade to 2.8.x
 After installation, you will have LinuxCNC 2.7.x installed.  To upgrade, you can add the following lines to your `
 /etc/apt/sources.list.d/linuxcnc.list` file:
