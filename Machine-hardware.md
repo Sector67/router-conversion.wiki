@@ -20,5 +20,9 @@
 
 All encoders are `HEDL-5540 I11` `1310A`.
 
+## Homing switches
+The homing switches are hall effect sensors, all Honeywell `SS441-s04`.
+
+
 ## Spindle brake
 The spindle brake is pneumatic, controlled via a 24V solenoid.  We've measured the solenoid to draw 25.1mA when activated.  
