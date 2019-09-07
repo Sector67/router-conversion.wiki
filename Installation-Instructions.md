@@ -45,7 +45,8 @@ The following options are specified when generating the machine configuration vi
 ### VCP page
 ### Mesa Card 0 page
 #### Configuration Page tab
-
+| Name | Value | Invert |
+| --- | --- | --- |
 |Board name| 7i93-Internal Data|
 |Firmware  | SVST4_4d |
 |Card address | 192.168.1.121 |
@@ -56,6 +57,8 @@ Then click "Accept component Changes"
 
 #### I/O Connector 1 tab
 
+| Name | Value | Invert |
+| --- | --- | --- |
 |Input 024 | X Home | Invert |
 |Input 025 | X2 Tandem Home | Invert |
 |Input 026 | Y Home | Invert |
@@ -66,7 +69,8 @@ We could set the switches as home+limit, but since we will be using software lim
 
 #### I/O Connector 2 tab
 
-
+| Name | Value | Invert |
+| --- | --- | --- |
 | Encoder 0 | X Encoder |
 | Encoder 1 | X2 Tandem Encoder |
 | Encoder 2 | Y Encoder |
