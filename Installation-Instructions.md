@@ -41,6 +41,10 @@ sudo apt-get install linuxcnc-uspace
 ## Generating a config via pncconf
 The following options are specified when generating the machine configuration via pncconf:
 
+### Start
+| Name | Value |
+| --- | --- |
+|Create a desktop shortcut to start LinuxCNC with this configuration | checked |
 ### Screen page
 ### VCP page
 ### Mesa Card 0 page
@@ -64,6 +68,7 @@ Then click "Accept component Changes"
 |Input 026 | Y Home | Invert |
 |Input 027 | Z Home | Invert |
 |Input 028 | ESTOP In |
+|Output 040 | Spindle Brake | 
 
 We could set the switches as home+limit, but since we will be using software limits for the other extent of each axis, and homing is required before running this gantry, we are configuring the switches as homing only.
 
@@ -80,7 +85,14 @@ We could set the switches as home+limit, but since we will be using software lim
 | PWM 2 | Y Axis PWM |
 | PWM 3 | Z Axis PWM |
 
-
+### X Motor
+### X Axis
+### Y Motor
+### Y Axis
+### Z Motor
+### Z Axis
+### Spindle Motor
+### 
 
 
 ## Fixing the generated pncconf
