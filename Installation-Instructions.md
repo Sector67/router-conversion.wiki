@@ -97,8 +97,9 @@ We could set the switches as home+limit, but since we will be using software lim
 
 ## Fixing the generated pncconf
 
-## The spindle brake
-This machine has a pneumatic brake on the Z axis to prevent the head from falling when not under power.  Ideally this brake would disengage a short time after the machine is enabled, and engage a short while before the machine is disabled.  We can make use of the LinuxCNC timedelay component to achieve at least the first part of that:
+## The spindle Z brake
+This machine has a pneumatic brake on the Z axis to prevent the head from falling when not under power.  Ideally this brake would disengage a short time after the machine is enabled, and engage a short while before the machine is disabled.  This is different than the "spindle brake" that is handled by the motion component, as that is intended to stop the spindle spinning versus stopping the spindle dropping.  Although reusing the spindle brake might work, it could have odd edge cases (moving the Z axis when the spindle is not supposed to be running, etc.). 
+ As a result, we'll have to handle this with a bit of customization.  We can make use of the LinuxCNC timedelay component to achieve at least the first part of that:
 
 (http://linuxcnc.org/docs/html/man/man9/timedelay.9.html)
 
