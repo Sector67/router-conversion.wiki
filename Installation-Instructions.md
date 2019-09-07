@@ -57,6 +57,7 @@ The following options are specified when generating the machine configuration vi
 |Num of encoders | 4 |
 |Num of pwm generators | 4 |
 |Num of step generators | 0 |
+
 Then click "Accept component Changes"
 
 #### I/O Connector 1 tab
