@@ -4,9 +4,9 @@
 
 |Axis | Motor | Voltage | Specs |
 |-----|-------|---------|-------|
-| X1  | Ametek Pittman M14437A170 | 24V |                     | 
-| X2  | Ametek Pittman M14437A170 |                
-| Y   | Ametek Pittman M14437A170 |           
+| X1  | Ametek Pittman M14437A170 | 24V |
+| X2  | Ametek Pittman M14437A170 | 24V |
+| Y   | Ametek Pittman M14437A170 | 24V |
 | Z   | maxon DC motor 148877 732925 | 48V | https://www.maxongroup.com/maxon/view/product/motor/dcmotor/re/re40/148877 |
 
 ## Encoders and axis movement
