@@ -1,6 +1,6 @@
 # This document describes the installation procedure for the gantry router at Sector67.
 
-## Special considerations adn decisions for this project
+## Special considerations and decisions for this project
 Some considerations when building this machine as of 8/31/2019:
 
 * We are using Mesa hardware (7i93) that requires the hm2_eth driver, which only works in uspace.  This means the stock RTAI kernel supplied with the current live CD will not work without modification.  As a result, it makes sense to make use of a newer image.  Images are available at (http://www.linuxcnc.org/testing-stretch-rtpreempt/
