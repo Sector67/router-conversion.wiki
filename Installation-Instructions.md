@@ -69,9 +69,13 @@ Then click "Accept component Changes"
 |Input 026 | Y Home | Invert |
 |Input 027 | Z Home | Invert |
 |Input 028 | ESTOP In |
-|Output 040 | Spindle Brake | 
+|Output 040 | Spindle Z Brake | 
+|Output 041 | TODO: flood coolant? | 
+|Output 042 | TODO: vacuum table custom signal? | 
 
-We could set the switches as home+limit, but since we will be using software limits for the other extent of each axis, and homing is required before running this gantry, we are configuring the switches as homing only.
+We could set the switches as home+limit, but since we will be using software limits for the other extent of each axis, and homing is required before running this gantry, we are configuring the switches as homing only.  The custom "Spindle Z Brake" signal is created by simply typing that name into the signal name box next to the 040 output.
+
+We are using the flood coolant signal to represent the table vacuum cleaner.
 
 #### I/O Connector 2 tab
 
