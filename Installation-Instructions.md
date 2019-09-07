@@ -8,7 +8,7 @@ Some considerations when building this machine as of 8/31/2019:
 
 * Configuring the `XXYZ` servo gantry configuration (tandem X motors) is much simpler in LinuxCNC 2.8.x.  As a result we will be using 2.8.x to get the machine working.  2.8.x is not officially released yet either, but will be hopefully soon.  PathPilot is also not yet based on 2.8.x, so we will not be able to move the configuration over to PathPilot for a while.
 
-* The pncconf wizard in LinuxCNC 2.8.x does not yet support the 7i93 Mesa card nor servo-based tandem axes.  So we will need to make manual modifications to the pncconf-generated files to get a working configuration. 
+* The pncconf wizard in LinuxCNC 2.8.x does not yet support the 7i93 Mesa card nor servo-based tandem axes.  So we will need to make manual modifications to the pncconf-generated files to get a working configuration.  UPDATE: Thanks to cmorely, as of 9/7/2019 the latest 2.8 branch does support the 7i93!
 
 # Installing 
 ## Basic LinuxCNC install
