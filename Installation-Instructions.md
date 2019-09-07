@@ -39,6 +39,38 @@ sudo apt-get install linuxcnc-uspace
 ```
 
 ## Generating a config via pncconf
+The following options are specified when generating the machine configuration via pncconf:
+
+### Screen page
+### VCP page
+### Mesa Card 0 page
+#### Configuration Page tab
+|Board name| 7i93-Internal Data|
+|Firmware  | SVST4_4d |
+|Card address | 192.168.1.121 |
+|Num of encoders | 4 |
+|Num of pwm generators | 4 |
+|Num of step generators | 0 |
+Then click "Accept component Changes"
+#### I/O Connector 1 tab
+|Input 024 | X Home | Invert |
+|Input 025 | X2 Tandem Home | Invert |
+|Input 026 | Y Home | Invert |
+|Input 027 | Z Home | Invert |
+|Input 028 | ESTOP In |
+We could set the switches as home+limit, but since we will be using software limits for the other extent of each axis, and homing is required before running this gantry, we are configuring the switches as homing only.
+#### I/O Connector 2 tab
+| Encoder 0 | X Encoder |
+| Encoder 1 | X2 Tandem Encoder |
+| Encoder 2 | Y Encoder |
+| Encoder 3 | Z Encoder |
+| PWM 0 | X Axis PWM |
+| PWM 1 | X2 Tandem PWM |
+| PWM 2 | Y Axis PWM |
+| PWM 3 | Z Axis PWM |
+
+
+
 
 ## Fixing the generated pncconf
 
