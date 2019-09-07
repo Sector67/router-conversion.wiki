@@ -2,6 +2,13 @@
 
 ## Motors
 
+|Axis | Motor | Voltage | Specs |
+|-----|-------|---------|-------|
+| X1  | Ametek Pittman M14437A170 | 24V |                     | 
+| X2  | Ametek Pittman M14437A170 |                
+| Y   | Ametek Pittman M14437A170 |           
+| Z   | maxon DC motor 148877 732925 | 48V | https://www.maxongroup.com/maxon/view/product/motor/dcmotor/re/re40/148877 |
+
 ## Encoders and axis movement
 
 |Axis | Encoder Counts per rev | Motor Pulley teeth | Pinion pulley teeth | Pinion teeth | Rack TPI | Encoder counts per inch |
@@ -10,6 +17,8 @@
 | X2   | 512                    |                    |                     |              |          | |
 | Y   | 512                    |                    |                     |              |          | |
 | Z   | 512                    |                    |                     |              |          | |
+
+All encoders are `HEDL-5540 I11` `1310A`.
 
 ## Spindle brake
 The spindle brake is pneumatic, controlled via a 24V solenoid.  We've measured the solenoid to draw 25.1mA when activated.  
