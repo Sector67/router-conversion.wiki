@@ -42,6 +42,17 @@ sudo apt-get install linuxcnc-uspace
 
 ## Fixing the generated pncconf
 
+## The spindle brake
+This machine has a pneumatic brake on the Z axis to prevent the head from falling when not under power.  Ideally this brake would disengage a short time after the machine is enabled, and engage a short while before the machine is disabled.  We can make use of the LinuxCNC timedelay component to achieve at least the first part of that:
+
+(http://linuxcnc.org/docs/html/man/man9/timedelay.9.html)
+
+To achieve that in harmony with our pnc-based configuration, we create a custom signal name for the spindle-brake in the pncconf GPIO configuration, and then put content in a custom.hal file to connect the machine enable signal to the timer input:
+
+```
+TODO: work this out...
+```
+
 ## Tuning the servo motors
 
 
