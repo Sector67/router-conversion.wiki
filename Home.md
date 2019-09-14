@@ -1,1 +1,2 @@
-Welcome to the Wiki for the Sector67 router conversion project.  You can find a detailed description of the machine hardware and electronics at [Machine-hardware](Machine-hardware).  You can find a detailed description of the software configuration process at 
+Welcome to the Wiki for the Sector67 router conversion project.  You can find a detailed description of the machine hardware and electronics at [Machine-hardware](Machine-hardware).  You can find a detailed description of the software configuration process at [Installation-Instructions](Installation-Instructions).
+
