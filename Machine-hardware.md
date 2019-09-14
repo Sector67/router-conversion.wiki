@@ -35,4 +35,13 @@ This circuit could perhaps be simplified by inverting the logic.  In general the
 
 TODO: example limit circuit
 
-We've created one of these for each axis on a perf board.
+|State | Voltage |
+|-----|-------|
+| on switch  | ~0V |
+| off switch  | ~7V |
+| no power  | ~0V |
+| all wires cut  | ~0V |
+
+Since the 7i37TA treats 0V as `true`, we invert the signals in the Hal configuration for the limit switches.
+
+We've created one of these circuits for each axis on a perf board.
