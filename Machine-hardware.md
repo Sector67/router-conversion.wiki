@@ -21,7 +21,7 @@
 All encoders are `HEDL-5540 I11` `1310A`.
 
 ## Homing switches
-The homing switches are hall effect sensors, all Honeywell `SS441-s04` (https://sensing.honeywell.com/honeywell-sensing-hall-effect-digital-position-ics-ss400-series-ss500-series-datasheet-32320997-b-en.pdf).  There is no stock homing switch on the Z azis.  We are using a Littlefuse `55140` 03H02A` `18320` (https://www.littelfuse.com/~/media/electronics/datasheets/hall_effect_sensors/littelfuse_hall_effect_sensors_55140_datasheet.pdf.pdf) to create one.  These Hall effect sensors are similar.
+The homing switches are hall effect sensors, all Honeywell `SS441-s04` (https://sensing.honeywell.com/honeywell-sensing-hall-effect-digital-position-ics-ss400-series-ss500-series-datasheet-32320997-b-en.pdf).  There is no stock homing switch on the Z azis.  We are using a Littlefuse `55140` `03H02A` `18320` (https://www.littelfuse.com/~/media/electronics/datasheets/hall_effect_sensors/littelfuse_hall_effect_sensors_55140_datasheet.pdf.pdf) to create one.  These Hall effect sensors are similar.
 
 ## Spindle brake
 The spindle brake is pneumatic, controlled via a 24V solenoid.  We've measured the solenoid to draw 25.1mA when activated.
