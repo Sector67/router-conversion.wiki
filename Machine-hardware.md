@@ -11,12 +11,12 @@
 
 ## Encoders and axis movement
 
-|Axis | Encoder Counts per rev | Motor Pulley teeth | Pinion pulley teeth | Pinion teeth | Rack TPI | Encoder counts per inch |
+|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (from original machine docs) | Encoder counts per inch |
 |-----|-----------------------:|-------------------:|--------------------:|-------------:|---------:|----------------------------:|
-| X1   | 512                    |                    |                     |              |          | |
-| X2   | 512                    |                    |                     |              |          | |
-| Y   | 512                    |                    |                     |              |          | |
-| Z   | 512                    |                    |                     |              |          | |
+| X1   | 512 | ? | ? | 312.9 | |
+| X2   | 512 | ? | ? | 312.9 | |
+| Y   | 512 | ? | ? | 260.8 | |
+| Z   | 512 | ? | ? | 682.67 | |
 
 All encoders are `HEDL-5540 I11` `1310A`.
 
