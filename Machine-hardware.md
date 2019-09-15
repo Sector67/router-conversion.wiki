@@ -11,14 +11,13 @@
 
 ## Encoders and axis movement
 
-|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement* | Encoder counts per inch |
+|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs) | Encoder counts per inch |
 |-----|----:|--:|--:|-------:|----------:|
 | X1  | 512 | ? | ? | 312.9  | 7947.66   |
 | X2  | 512 | ? | ? | 312.9  | 7947.66   |
 | Y   | 512 | ? | ? | 260.8  | 6624.32   |
 | Z   | 512 | ? | ? | 682.67 | 17339.818 |
 
-* From original machine docs
 All encoders are `HEDL-5540 I11` `1310A`.
 
 ## Homing switches
