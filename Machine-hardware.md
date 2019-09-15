@@ -11,7 +11,7 @@
 
 ## Encoders and axis movement
 
-|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs) | Encoder counts per inch |
+|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs, after multiplying by four, so basically edges per mm) | Encoder counts per inch |
 |-----|----:|--:|--:|-------:|----------:|
 | X1  | 512 | ? | ? | 312.9  | 7947.66   |
 | X2  | 512 | ? | ? | 312.9  | 7947.66   |
