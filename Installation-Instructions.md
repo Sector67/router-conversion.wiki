@@ -104,8 +104,8 @@ We are using the flood coolant signal to represent the table vacuum cleaner.
 
 ### X Axis
 
-| Name | Value |
-| --- | --- | 
+| Name | Value | Note |
+| --- | --- | ---- |
 | Positive Travel Distance | ? |
 | Negative Travel Distance | ? |
 | Home Position Location | ? |
@@ -115,7 +115,7 @@ We are using the flood coolant signal to represent the table vacuum cleaner.
 | Home latch Velocity | ? |
 | Home Final Velocity | ? |
 | Use Encoder Index For Home | Yes |
-| Home Search Sequence | -2 |
+| Home Search Sequence | 2 | pncconf automatically adds the negative for tandem axes |
 
 ### Y Motor
 
