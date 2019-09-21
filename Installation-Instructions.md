@@ -68,7 +68,7 @@ Then click "Accept component Changes"
 |Input 025 | X2 Tandem Home | Invert |
 |Input 026 | Y Home | Invert |
 |Input 027 | Z Home | Invert |
-|Input 028 | ESTOP In |
+|Input 028 | ESTOP In | Invert |
 |Output 040 | Spindle Z Brake | 
 |Output 041 | TODO: flood coolant? | 
 |Output 042 | TODO: vacuum table custom signal? | 
@@ -93,11 +93,80 @@ We are using the flood coolant signal to represent the table vacuum cleaner.
 | PWM 3 | Z Axis PWM |
 
 ### X Motor
+
+| Name | Value |
+| --- | --- | 
+| encoder Scale | 7947.66 |
+| Maximum Velocity | ? |
+| Maximum Acceleration | ? |
+| Rapid Speed Following Error | 0.500 |
+| Feed Speed Following Error | 0.0500 |
+
 ### X Axis
+
+| Name | Value |
+| --- | --- | 
+| Positive Travel Distance | ? |
+| Negative Travel Distance | ? |
+| Home Position Location | ? |
+| Home Switch Location | ? |
+| Home Search Velocity | ? |
+| Home Search Direction | Towards Positive Limit |
+| Home latch Velocity | ? |
+| Home Final Velocity | ? |
+| Use Encoder Index For Home | Yes |
+| Home Search Sequence | -2 |
+
 ### Y Motor
+
+| Name | Value |
+| --- | --- | 
+| encoder Scale | 6624.32 |
+| Maximum Velocity | ? |
+| Maximum Acceleration | ? |
+| Rapid Speed Following Error | 0.500 |
+| Feed Speed Following Error | 0.0500 |
+
 ### Y Axis
+
+| Name | Value |
+| --- | --- | 
+| Positive Travel Distance | ? |
+| Negative Travel Distance | ? |
+| Home Position Location | ? |
+| Home Switch Location | ? |
+| Home Search Velocity | ? |
+| Home Search Direction | Towards Positive Limit |
+| Home latch Velocity | ? |
+| Home Final Velocity | ? |
+| Use Encoder Index For Home | Yes |
+| Home Search Sequence | 1 |
+
 ### Z Motor
+
+| Name | Value |
+| --- | --- | 
+| encoder Scale | 17339.818 |
+| Maximum Velocity | ? |
+| Maximum Acceleration | ? |
+| Rapid Speed Following Error | 0.500 |
+| Feed Speed Following Error | 0.0500 |
+
 ### Z Axis
+
+| Name | Value |
+| --- | --- | 
+| Positive Travel Distance | ? |
+| Negative Travel Distance | ? |
+| Home Position Location | ? |
+| Home Switch Location | ? |
+| Home Search Velocity | ? |
+| Home Search Direction | Towards Negative Limit |
+| Home latch Velocity | ? |
+| Home Final Velocity | ? |
+| Use Encoder Index For Home | Yes |
+| Home Search Sequence | 0 |
+
 ### Spindle Motor
 ### 
 
