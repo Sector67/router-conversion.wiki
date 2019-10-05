@@ -11,14 +11,14 @@
 
 ## Encoders and axis movement
 
-|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs, after multiplying by four, so basically edges per mm) | Encoder counts per inch |
-|-----|----:|--:|--:|-------:|----------:|
-| X1  | 512 | ? | ? | 312.9  | 7947.66   |
-| X2  | 512 | ? | ? | 312.9  | 7947.66   |
-| Y   | 512 | ? | ? | 260.8  | 6624.32   |
-| Z   | 512 | ? | ? | 682.67 | 17339.818 |
+|Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs, after multiplying by four, so basically edges per mm) | Encoder counts per inch | Invert in HW? | Invert in SW? |
+|-----|----:|--:|--:|-------:|----------:|---|---|
+| X1  | 512 | ? | ? | 312.9  | 7947.66   |Yes| No|
+| X2  | 512 | ? | ? | 312.9  | 7947.66   | No| No|
+| Y   | 512 | ? | ? | 260.8  | 6624.32   |Yes| No|
+| Z   | 512 | ? | ? | 682.67 | 17339.818 | No| No|
 
-All encoders are `HEDL-5540 I11` `1310A`.
+All encoders are `HEDL-5540 I11` `1310A`.  To keep the software configuration simpler, we have "inverted" the X1 and Y axes encoders in the wiring, switching the A and B signals.
 
 ## Homing switches
 The homing switches are hall effect sensors, all Honeywell `SS441-s04` (https://sensing.honeywell.com/honeywell-sensing-hall-effect-digital-position-ics-ss400-series-ss500-series-datasheet-32320997-b-en.pdf).  There is no stock homing switch on the Z azis.  We are using a Littlefuse `55140` `03H02A` `18320` (https://www.littelfuse.com/~/media/electronics/datasheets/hall_effect_sensors/littelfuse_hall_effect_sensors_55140_datasheet.pdf.pdf) to create one.  These Hall effect sensors are similar.
