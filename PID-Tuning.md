@@ -38,4 +38,34 @@ the PWM scheme can work well.
 
 We'll first want a faster servo control loop than the default configuration provides.  Before tuning, we've made to sure to have the machine encoders wired and scaled properly and the motor drives working in coordination with the controllers so that the machine can move very slowly under closed-loop control with the default PID parameters.
 
-Then we determine the machine max velocity and acceleration by running the axis in open loop mode and applying a step input of the maximum control voltage.  For this machine, that meant disconnecting a motor from the Mesa control card and directly wiring it to +36V, being very careful to drive the machine in a safe direction.  HAL scope can be used to capture the information you need to determine max velocity and acceleration, with the following signals: `TODO:...`
+Then we determine the machine max velocity and acceleration by running the axis in open loop mode and applying a step input of the maximum control voltage.  For this machine, that meant disconnecting a motor from the Mesa control card and directly wiring it to +48V, being very careful to drive the machine in a safe direction.  HAL scope can be used to capture the information you need to determine max velocity and acceleration, with the following signals: `TODO:...`
+
+f-errors set large in the config file, an 1.5 and 1.05 inches
+make sure backlash is small
+
+Machine -> Halscope
+```
+joint.2.f-error
+joint.2.pos-fb
+y-vel-fb
+```
+trigger on `v-vel-fb` rising
+
+Machine -> Calibration
+JOINT_2
+
+
+Configure max velocity to ~300in/min via the slider
+
+run MDI command
+```
+g1 y5 f300
+```
+enable single trigger in halscope
+run MDI command
+```
+g0y15
+```
+
+Configure P until there is no oscillation
+
