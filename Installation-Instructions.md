@@ -48,9 +48,8 @@ The following options are specified when generating the machine configuration vi
 ### Base Information page
 | Name | Value | Notes |
 | --- | --- | --- |
-| Actual Servo Period | 250000 ns | Setting this faster than the default is helpful for the H-bridge tuning |
+| Actual Servo Period | 500000 ns | Setting this faster than the default is helpful for the H-bridge tuning.  We were getting real time notifications at 250000 ns|
 | Require homing before MDI / Running | checked | This is fairly important for the gantry configuration |
-| Actual Servo Period | 250000 ns | Setting this faster than the default is helpful for the H-bridge tuning |
 ### Screen page
 | Name | Value | Notes |
 | --- | --- | --- |
