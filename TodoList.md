@@ -9,9 +9,14 @@ All done except additional I/O
 - [ ] Continue to work on wiring for other I/O.
 - [ ] Do we have a contactor for the vacuum pump?
 - [ ] Implement an estop 
+- [ ] Implement a reliable 24VDC supply for the limits and estop
+- [ ] Clean up all wiring
+- [ ] Square up gantry bearings
+- [ ] Measure gantry squareness and adjust
+- [ ] Implement a more permanent air supply to the Z axis.
 - [X] Get the encoder pulses per inch tuning figured out for all axes, the info Chris sent will help with that
-- [X] Measure the current draw of the pneumatic brake solenoid to see if we can drive it directly from the 7i37TA with a flyback diode or if we need a relay: 24mA
-- [X] Integrate the 36V power supply to the motor controllers
-- [X] Measure max velocity of the Y axis @ 36 V.  I am thinking take a video of it with a tape measure in the shot and we can count video frames: ~1550 IPM
+- [X] Measure the current draw of the pneumatic brake solenoid to see if we can drive it directly from the 7i37TA with a flyback diode or if we need a relay: 24mA.  We can drive it directly and that is done.
+- [X] Integrate the 48V power supply to the motor controllers
+- [X] Measure max velocity of the Y axis @ 48 V.  I am thinking take a video of it with a tape measure in the shot and we can count video frames: ~1550 IPM
 - [X] Investigate the best path forward for gantry configuration that will eventually integrate with PathPilot.  We are moving forward with LinuxCNC 2.8
 
