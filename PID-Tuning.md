@@ -40,8 +40,12 @@ We'll first want a faster servo control loop than the default configuration prov
 
 Then we determine the machine max velocity and acceleration by running the axis in open loop mode and applying a step input of the maximum control voltage.  For this machine, that meant disconnecting a motor from the Mesa control card and directly wiring it to +48V, being very careful to drive the machine in a safe direction.  HAL scope can be used to capture the information you need to determine max velocity and acceleration, with the following signals: `TODO:...`
 
+Set the servo period to 250,000 ns
+
 f-errors set large in the config file, an 1.5 and 1.05 inches
-make sure backlash is small
+make sure the backlash in the system is as small as possible.  It will be very difficult to tune a system with significant backlash.
+
+
 
 Machine -> Halscope
 ```
