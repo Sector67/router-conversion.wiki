@@ -38,16 +38,15 @@ the PWM scheme can work well.
 
 We'll first want a faster servo control loop than the default configuration provides.  Before tuning, we've made to sure to have the machine encoders wired and scaled properly and the motor drives working in coordination with the controllers so that the machine can move very slowly under closed-loop control with the default PID parameters.
 
-Then we determine the machine max velocity and acceleration by running the axis in open loop mode and applying a step input of the maximum control voltage.  For this machine, that meant disconnecting a motor from the Mesa control card and directly wiring it to +48V, being very careful to drive the machine in a safe direction.  HAL scope can be used to capture the information you need to determine max velocity and acceleration, with the following signals: `TODO:...`
+Then we determine the machine max velocity and acceleration by running the axis in open loop mode and applying a step input of the maximum control voltage.  For this machine, that meant disconnecting a motor from the Mesa control card and directly wiring it to +48V, being very careful to drive the machine in a safe direction.  HAL scope can be used to capture the information you need to determine max velocity and acceleration, with signals such as `x-vel-fb` or `y-vel-fb`.  For the X gantry axis, this was a bit more complicated, so we used the values from the Y axis (same motors) as a starting point for the X axis.  
 
-Set the servo period to 250,000 ns
+We set the servo period to 500,000 ns (we had intermittent real time errors at 250,000 ns on our current PC) to provide a faster PC-side control loop.
 
-f-errors set large in the config file, an 1.5 and 1.05 inches
-make sure the backlash in the system is as small as possible.  It will be very difficult to tune a system with significant backlash.
+For tuning, we set large following errors in the config file, an 1.5 and 1.05 inches, instead of 0.5 and 0.05.
 
+We had issues tuning initially related to backlash in the rack and pinion, so we made sure the backlash in the system is was as small as possible.  It is very difficult to tune a system with significant backlash.  In addition to tightening the rack and pinions, we made sure the belts were tight.
 
-
-Machine -> Halscope
+To actually tune an axis, start LinuxCNC and open `Machine -> Halscope` with the following signals:
 ```
 joint.2.f-error
 joint.2.pos-fb
@@ -55,21 +54,30 @@ y-vel-fb
 ```
 trigger on `v-vel-fb` rising
 
-Machine -> Calibration
-JOINT_2
+Then use a simple gcode program to run the axis through a step motion.  Something like:
 
-
-Configure max velocity to ~300in/min via the slider
-
-run MDI command
 ```
-g1 y5 f300
-```
-enable single trigger in halscope
-run MDI command
-```
-g0y15
+TODO: get this from the machine
 ```
 
-Configure P until there is no oscillation
+Then open up the `Machine -> Calibration` settings to tune specific values.  You can test new tuning values for each joint.  For the gantry axis, it makes most sense to set both X joints the same.
 
+The tuning cycle is then:
+
+1) Enter new tuning values and click test.
+2) Enable the a single trigger in halscope
+3) Run the gcode program
+4) Observe the following error
+
+You can use this procedure to get a better sense how individual tuning changes effect the system.  Depending on the type of control system you have, you can take different approaches.  For this brushed DC h-bridge system, the following worked well:
+
+1) Adjust P until the axis is stiff (in our case 60 for Y)
+2) Adjust D to reduce oscillation but not so much that the axis buzzes (in our case 0.1 for Y)
+3) Add FF1 to reduce stead state error (in our case ~0.0345 for Y)
+4) Add FF2 to reduce acceleration error (in our case, 0.0 for Y)
+
+We then started with these values for X.
+
+For these settings, the OUTPUT_SCALE was set to 1.0, to match the 0.0-1.0 expected for the PWMGen input.  You can choose different scales, and your tuning terms will adjust appropriately.
+
+The Z axis can be somewhat more difficult to tune since it has a constant weight in one direction only.  You can view the output of the PID command under this load and use that value as a bias to try and keep the PID loop a bit more symmetric.
