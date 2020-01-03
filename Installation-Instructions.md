@@ -45,9 +45,22 @@ The following options are specified when generating the machine configuration vi
 | Name | Value |
 | --- | --- |
 |Create a desktop shortcut to start LinuxCNC with this configuration | checked |
+### Base Information page
+| Name | Value | Notes |
+| --- | --- | --- |
+| Actual Servo Period | 250000 ns | Setting this faster than the default is helpful for the H-bridge tuning |
+| Require homing before MDI / Running | checked | This is fairly important for the gantry configuration |
+| Actual Servo Period | 250000 ns | Setting this faster than the default is helpful for the H-bridge tuning |
 ### Screen page
+| Name | Value | Notes |
+| --- | --- | --- |
+| Display Geometry | xxyz | Initiates gantry configuration |
+| Max linear velocity | 600 in/min | Current tuning value |
 ### VCP page
 ### Mesa Card 0 page
+| Name | Value | Notes |
+| --- | --- | --- |
+| PWM base frequency | 50000 Hz | Per documentation on (http://linuxcnc.org/docs/html/config/pncconf.html) |
 #### Configuration Page tab
 | Name | Value | Invert |
 | --- | --- | --- |
