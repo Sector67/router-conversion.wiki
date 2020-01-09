@@ -66,5 +66,6 @@ TODO: circuit diagram
 ## Spindle on/off
 The initial spindle will be a Hitachi router.  The router pulls about 11 amps, and so we implemented a 30A contactor to turn the router on and off.  The contactor is controlled by a smaller relay that is activated by a 24VDC signal controlled via a Mesa 7i37TA output signal.
 
+### A circuit diagram of for the spindle on/off signal
 
-
+[[https://github.com/Sector67/router-conversion/blob/master/images/spindle-on-diagram.png|alt=spindle on/off circuit diagram]]
