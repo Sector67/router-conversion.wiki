@@ -61,7 +61,7 @@ This is generally safe behavior for an estop button.  Since the 7i37TA treats 0V
 ## Spindle Z brake circuit
 The spindle Z brake is a pneumatic solenoid operated by a digital output.  It pulls ~25mA and 24VDC which is well within the capabilities of the Mesa 7i37TA, so we can simply put the solenoid in series with the outputs.  We have added a flyback diode as the solenoid is an inductor.  This circuit is shown below:
 
-TODO: circuit diagram
+[[https://github.com/Sector67/router-conversion/blob/master/images/hall-effect-limit-circuit.png|alt=sZ brake circuit]]
 
 ## Spindle on/off
 The initial spindle will be a Hitachi router.  The router pulls about 11 amps, and so we implemented a 30A contactor to turn the router on and off.  The contactor is controlled by a smaller relay that is activated by a 24VDC signal controlled via a Mesa 7i37TA output signal.
