@@ -33,7 +33,7 @@ The homing switches are 3-wire hall effect sensors as described above, operating
 
 This circuit could perhaps be simplified by inverting the logic.  In general the behavior we want from limit+home switches is that a cut wire/loss of power should act like an "on switch" state.  Since we are only using these switches for homing this is not a significant concern, but in the event we wanted to add limit functionality it would be nice to be able to do so without changing the circuit while still having the desired limit behavior.  This leads us to the circuit diagram shown below:
 
-TODO: example limit circuit
+[[https://github.com/Sector67/router-conversion/blob/master/images/hall-effect-limit-circuit.png|alt=limit circuit]]
 
 |State | Voltage |
 |-----|-------|
@@ -61,7 +61,7 @@ This is generally safe behavior for an estop button.  Since the 7i37TA treats 0V
 ## Spindle Z brake circuit
 The spindle Z brake is a pneumatic solenoid operated by a digital output.  It pulls ~25mA and 24VDC which is well within the capabilities of the Mesa 7i37TA, so we can simply put the solenoid in series with the outputs.  We have added a flyback diode as the solenoid is an inductor.  This circuit is shown below:
 
-[[https://github.com/Sector67/router-conversion/blob/master/images/hall-effect-limit-circuit.png|alt=sZ brake circuit]]
+[[https://github.com/Sector67/router-conversion/blob/master/images/z-brake-circuit.png|alt=Z brake circuit]]
 
 ## Spindle on/off
 The initial spindle will be a Hitachi router.  The router pulls about 11 amps, and so we implemented a 30A contactor to turn the router on and off.  The contactor is controlled by a smaller relay that is activated by a 24VDC signal controlled via a Mesa 7i37TA output signal.
