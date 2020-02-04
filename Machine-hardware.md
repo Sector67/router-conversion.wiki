@@ -9,6 +9,9 @@
 | Y   | Ametek Pittman M14437A170 | 24V |
 | Z   | maxon DC motor 148877 732925 | 48V | https://www.maxongroup.com/maxon/view/product/motor/dcmotor/re/re40/148877 |
 
+## The X1 axis
+![The X1 axis](https://github.com/Sector67/router-conversion/blob/master/images/router-x1-axis.png)
+
 ## Encoders and axis movement
 
 |Axis | Encoder Counts per rev | Pinion teeth | Rack TPI | Counts per mm of movement (From original machine docs, after multiplying by four, so basically edges per mm) | Encoder counts per inch | Invert in HW? | Invert in SW? |
@@ -26,6 +29,8 @@ The homing switches are hall effect sensors, all Honeywell `SS441-s04` (https://
 ## Spindle brake
 The spindle brake is pneumatic, controlled via a 24V solenoid.  We've measured the solenoid to draw 25.1mA when activated.
 
+## The router head
+![The router head](https://github.com/Sector67/router-conversion/blob/master/images/router-head.png)
 # Electronics 
 
 ## Homing switch circuit
