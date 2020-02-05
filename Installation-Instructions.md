@@ -191,8 +191,11 @@ This machine has a pneumatic brake on the Z axis to prevent the head from fallin
 
 (http://linuxcnc.org/docs/html/man/man9/timedelay.9.html)
 
-To achieve that in harmony with our pnc-based configuration, we create a custom signal name for the spindle-brake in the pncconf GPIO configuration, and then put content in a custom.hal file to connect the machine enable signal to the timer input.  To see the solution you can view our custom.hal file.
+To achieve that in harmony with our pnc-based configuration, we create a custom signal name for the spindle-brake in the pncconf GPIO configuration, and then put content in a `custom.hal` file to connect the machine enable signal to the timer input.  To see the solution you can view our `config/custom.hal` file.
+
+## Spindle delay
+We currently do not have RPM feedback for the spindle, so we want to introduce a fixed delay after starting the spindle and before cutting.  In LinuxCNC 2.8 the `spindle.0.at-speed` signal is perfect for this, and you can view our `config/custom.hal` file to see how we introduced a 3 second delay after spindle startup.  Rapids will still happen after spindle startup, but not cuts.
 
 ## Squaring the gantry
-If there are issues with the gantry squareness after homing, those can be addressed by changing the HOME_OFFSET of one of the X joints in the .ini file.  This could also be fixed by adjusting the location of the home switch, but solving it in software is fairly simple.  You can see the values in the config file for how we have fixed a 0.06 inch difference.  Also you can see in the fix-config.sh script how we automated that for the X1 axis, since pncconf does not allow distinct HOME_OFFSET settings per joint. 
+If there are issues with the gantry squareness after homing, those can be addressed by changing the HOME_OFFSET of one of the X joints in the .ini file.  This could also be fixed by adjusting the location of the home switch, but solving it in software is fairly simple.  You can see the values in the config file for how we have fixed a 0.06 inch difference.  Also you can see in the 'scripts/fix-config.sh` script how we automated that for the X1 axis, since pncconf does not allow distinct HOME_OFFSET settings per joint. 
 
