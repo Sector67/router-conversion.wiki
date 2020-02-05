@@ -184,6 +184,14 @@ We are using the flood coolant signal to represent the table vacuum cleaner.
 
 
 ## Fixing the generated pncconf
+There are a couple of defects in the generated configuration that we are fixing via shell script.  These scripts should be run after each pncconf configuration change to ensure proper functionality:
+
+```
+~/fix-config.sh
+~/fix-launcher.sh
+```
+
+The scripts can be seen in our repo in the `scripts` directory.
 
 ## The spindle Z brake
 This machine has a pneumatic brake on the Z axis to prevent the head from falling when not under power.  Ideally this brake would disengage a short time after the machine is enabled, and engage a short while before the machine is disabled.  This is different than the "spindle brake" that is handled by the motion component, as that is intended to stop the spindle spinning versus stopping the spindle dropping.  Although reusing the spindle brake might work, it could have odd edge cases (moving the Z axis when the spindle is not supposed to be running, etc.). 
