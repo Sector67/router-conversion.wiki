@@ -53,7 +53,7 @@ The following options are specified when generating the machine configuration vi
 ### Screen page
 | Name | Value | Notes |
 | --- | --- | --- |
-| Display Geometry | xxyz | Initiates gantry configuration |
+| Display Geometry | xyz | This is different than the trajectory. |
 | Max linear velocity | 600 in/min | Current tuning value |
 ### VCP page
 ### Mesa Card 0 page
